@@ -1,41 +1,40 @@
-#Análise de Desempenho Escolar
+# Análise de Desempenho Escolar
 
 Projeto em Python desenvolvido para praticar análise de dados e visualização gráfica a partir de notas de alunos.
 
 ## Funcionalidades
+
 - Cadastro e estruturação de notas com Pandas.
 - Cálculo automático de média individual e média geral da turma.
 - Classificação de alunos em **Aprovado** ou **Reprovado** (critério: média >= 6.0).
 - Cálculo de porcentagem de aprovação e reprovação.
-- Geração de gráficos de barras e de pizza com Matplotlib.
+- Geração de gráficos de barras e de pizza com Matplotlib, salvos em `grafico_desempenho.png`.
+
+![Gráfico de desempenho](grafico_desempenho.png)
 
 ## Tecnologias
+
 - Python
 - Pandas
 - Matplotlib
 
 ## Como executar
-1. Clone o repositório
-2. Instale as dependências: `pip install pandas matplotlib`
-3. Execute: `python main.py`
 
+1. Clone o repositório:
 
-# Controle Financeiro Pessoal
+   ```bash
+   git clone https://github.com/fabricioturcatto/python-school-analysis..git
+   cd python-school-analysis.
+   ```
 
-Script em Python para organizar receitas e despesas mensais, agrupar gastos por categoria e gerar visualizações rápidas da saúde financeira.
+2. Instale as dependências:
 
-## Funcionalidades
-- Registro estruturado de entradas e saídas.
-- Cálculo automático de total de receitas, total de despesas e saldo mensal.
-- Agrupamento de despesas por categoria.
-- Geração de gráficos comparativos com Matplotlib.
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-## Tecnologias
-- Python
-- Pandas
-- Matplotlib
+3. Execute:
 
-## Como executar
-1. Clone o repositório
-2. Instale as dependências: `pip install pandas matplotlib`
-3. Execute: `python main.py`
+   ```bash
+   python main.py
+   ```
